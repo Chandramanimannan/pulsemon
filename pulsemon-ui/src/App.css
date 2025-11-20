@@ -1,0 +1,8 @@
+/* src/App.css */
+body {
+  background: #f7fafd;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+.MuiPaper-root {
+  box-shadow: 0 2px 8px #00000017;
+}

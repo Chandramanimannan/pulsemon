@@ -1,0 +1,10 @@
+#!/bin/bash
+
+# Reload systemd to pick up new service
+systemctl daemon-reload
+
+# Enable and start pulsemon service
+systemctl enable pulsemon
+systemctl start pulsemon
+
+exit 0

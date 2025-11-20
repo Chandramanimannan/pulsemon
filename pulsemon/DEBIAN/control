@@ -1,0 +1,9 @@
+Package: pulsemon
+Version: 1.0
+Section: admin
+Priority: optional
+Architecture: all
+Depends: python3, python3-psutil, python3-flask, python3-flask-cors
+Maintainer: chandramani chandramanimannan@gmail.com
+Description: PulseMon System Monitor with Dashboard UI
+ A real-time Linux server monitoring dashboard with React UI
